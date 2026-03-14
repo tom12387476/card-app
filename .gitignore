@@ -1,0 +1,40 @@
+# 微信小程序项目 .gitignore 文件
+
+# 依赖包
+node_modules/
+
+# 临时文件
+temp/
+tmp/
+
+# 编译生成的文件
+dist/
+build/
+
+# IDE 相关文件
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# 操作系统相关文件
+Thumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# 本地配置文件
+project.private.config.json
+
+# 日志文件
+logs/
+*.log
+
+# 测试文件
+coverage/
+.nyc_output/

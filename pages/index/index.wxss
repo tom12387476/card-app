@@ -1,0 +1,103 @@
+/* 整体背景 */
+page {
+  background-color: #1A73E8;
+  min-height: 100vh;
+  padding: 20rpx;
+  box-sizing: border-box;
+}
+
+/* 名片主体卡片 */
+.header,
+.contacts,
+.skills,
+.bio {
+  background-color: white;
+  border-radius: 16rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.1);
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+}
+
+/* 顶部区域样式 */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* 头像占位区 */
+.avatar {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  background-color: #1A73E8;
+  margin-bottom: 24rpx;
+}
+
+/* 姓名样式 */
+.name {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 16rpx;
+}
+
+/* 专业年级样式 */
+.education {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16rpx;
+}
+
+.education-item {
+  font-size: 28rpx;
+  color: #666;
+}
+
+/* 区域标题样式 */
+.section-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  color: #333;
+}
+
+/* 联系方式样式 */
+.contact-item {
+  font-size: 28rpx;
+  margin-bottom: 12rpx;
+  display: flex;
+}
+
+.contact-label {
+  color: #666;
+  margin-right: 8rpx;
+}
+
+.contact-value {
+  color: #333;
+}
+
+/* 技能标签样式 */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+
+.skill-tag {
+  background-color: #E3F2FD;
+  border-radius: 16rpx;
+  padding: 8rpx 20rpx;
+  font-size: 28rpx;
+  color: #1976D2;
+}
+
+/* 个人简介样式 */
+.bio-content {
+  font-size: 28rpx;
+  line-height: 1.5;
+  color: #333;
+  text-align: justify;
+}

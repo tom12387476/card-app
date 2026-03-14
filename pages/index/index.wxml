@@ -1,0 +1,36 @@
+<!-- 顶部区域：头像、姓名、专业年级 -->
+<view class="header">
+  <!-- 圆形头像占位 -->
+  <view class="avatar"></view>
+  
+  <!-- 姓名显示 -->
+  <view class="name">{{name}}</view>
+  
+  <!-- 专业年级列表 -->
+  <view class="education">
+    <view wx:for="{{education}}" wx:key="type" class="education-item">{{item.content}}</view>
+  </view>
+</view>
+
+<!-- 联系方式区域 -->
+<view class="contacts">
+  <view class="section-title">联系方式</view>
+  <view wx:for="{{contacts}}" wx:key="type" class="contact-item">
+    <text class="contact-label">{{item.label}}：</text>
+    <text class="contact-value">{{item.value}}</text>
+  </view>
+</view>
+
+<!-- 技能标签区域 -->
+<view class="skills">
+  <view class="section-title">技能标签</view>
+  <view class="skills-container">
+    <view wx:for="{{skills}}" wx:key="*this" class="skill-tag" bindtap="onSkillTap" data-skill="{{item}}">{{item}}</view>
+  </view>
+</view>
+
+<!-- 简介区域 -->
+<view class="bio">
+  <view class="section-title">个人简介</view>
+  <view class="bio-content">{{bio}}</view>
+</view>
